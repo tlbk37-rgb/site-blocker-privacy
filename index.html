@@ -63,8 +63,8 @@
   <h2>1. What data is processed</h2>
   <p>Site Blocker only stores the list of domains you choose to block, plus optional lock timestamps (if you set a commitment lock), your selected interface language, and your Pro license status if you upgrade. No browsing history, page content, keystrokes, or personal identifying information is collected.</p>
 
-  <h2>2. Why broad host permissions are requested</h2>
-  <p>The extension uses Chrome's declarativeNetRequest API to compare the URLs you navigate to against your own block list, and redirect matching requests to its own local page. This requires host permissions covering all URLs, but the extension does not read page content, track browsing history, or transmit any visited URLs to a server.</p>
+  <h2>2. How site blocking permissions work</h2>
+  <p>Site Blocker uses Chrome's declarativeNetRequest API together with runtime-requested, per-site permissions. When you add a domain to your block list, the extension asks Chrome for permission to access that specific domain only (via chrome.permissions.request) — not a blanket permission for all websites. If you remove a site from your block list, that permission is released. The extension does not read page content, track browsing history, or transmit any visited URLs to a server.</p>
 
   <h2>3. Storage location</h2>
   <p>All data described above is stored locally in your Chrome browser via <code>chrome.storage.local</code>. It never leaves your device.</p>
