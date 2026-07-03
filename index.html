@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Site Blocker</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+    color: #1a1a2e;
+    line-height: 1.6;
+    background: #fafafa;
+  }
+  h1 {
+    font-size: 28px;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 18px;
+    margin-top: 36px;
+    margin-bottom: 8px;
+    color: #1a1a2e;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 6px;
+  }
+  p {
+    margin: 8px 0;
+  }
+  a {
+    color: #db2777;
+  }
+  .contact-box {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 12px;
+  }
+  footer {
+    margin-top: 60px;
+    font-size: 13px;
+    color: #999;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+  <h1>Privacy Policy — Site Blocker</h1>
+  <p class="updated">Last updated: July 2026</p>
+
+  <p>Site Blocker is a Chrome extension that blocks websites you choose and redirects them to a motivational "Stay Focused" page. This policy explains what data the extension processes and why.</p>
+
+  <h2>1. What data is processed</h2>
+  <p>Site Blocker only stores the list of domains you choose to block, plus optional lock timestamps (if you set a commitment lock), your selected interface language, and your Pro license status if you upgrade. No browsing history, page content, keystrokes, or personal identifying information is collected.</p>
+
+  <h2>2. Why broad host permissions are requested</h2>
+  <p>The extension uses Chrome's declarativeNetRequest API to compare the URLs you navigate to against your own block list, and redirect matching requests to its own local page. This requires host permissions covering all URLs, but the extension does not read page content, track browsing history, or transmit any visited URLs to a server.</p>
+
+  <h2>3. Storage location</h2>
+  <p>All data described above is stored locally in your Chrome browser via <code>chrome.storage.local</code>. It never leaves your device.</p>
+
+  <h2>4. Third-party services</h2>
+  <p>If you purchase the Pro upgrade, entering a license key triggers a single request to Gumroad's license verification API (<code>api.gumroad.com</code>) to confirm the key is valid. Gumroad also independently processes payment information as the payment provider for the purchase — this happens on Gumroad's own checkout page, not inside the extension. No other third-party services, analytics, or advertising SDKs are used.</p>
+
+  <h2>5. Data sharing</h2>
+  <p>Site Blocker does not sell, rent, or share your data with third parties, beyond the Gumroad license verification described above.</p>
+
+  <h2>6. Data deletion</h2>
+  <p>You can remove individual blocked sites at any time from within the extension. Removing the extension deletes all locally stored data automatically.</p>
+
+  <h2>7. Contact</h2>
+  <div class="contact-box">
+    <p>For questions about this privacy policy, contact:</p>
+    <p><a href="mailto:n3rdk1n6@gmail.com">n3rdk1n6@gmail.com</a></p>
+  </div>
+
+  <footer>
+    Site Blocker — Chrome Extension
+  </footer>
+
+</body>
+</html>
